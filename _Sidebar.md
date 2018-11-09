@@ -4,6 +4,7 @@
 * [HTML](html)
 * [CSS](css)
 * [JavaScript](javascript)
+* [Npm](npm)
 * [Http](http)
 * [Koa](koa)
 * [Web1.0:Form](form)
