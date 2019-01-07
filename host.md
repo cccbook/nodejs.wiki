@@ -1,5 +1,9 @@
 # 架站知識
 
+## HTTPS
+
+* [MKCERT: 用 localhost 架 https 站](https://blog.filippo.io/mkcert-valid-https-certificates-for-localhost/)
+
 ## DNS
 
 參考: https://support.dnsimple.com/articles/differences-between-a-cname-alias-url/
