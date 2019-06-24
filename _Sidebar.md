@@ -1,7 +1,6 @@
 ## Node.js 網站設計
 
 * [基礎](basic)
-* [Npm](npm)
 * [Http](http)
 * [Koa](koa)
 * [Web1:Form](form)
